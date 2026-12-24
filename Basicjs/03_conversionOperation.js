@@ -18,3 +18,39 @@ console.log(typeof convert)
 //true=>1; false=>0 boolean to integer
 //0=>false; 1=>true  0,1 to boolean
 //"value"=>true; ""=>false   string to boolean and emptystring to boolean
+
+
+
+//************************************** Operations ********************************************
+let valu=15
+let nevvalu=-valu
+console.log(nevvalu); // prints negative value
+
+console.log(2+5);
+
+// Important operation concept
+let str1= "Shree"
+let str2=" Ram"
+let str3= str1+str2
+console.log(str3);
+
+
+console.log("1"+2); //output is 12
+console.log(1+"2");// output is 12
+console.log("1"+2+2);//output is 122
+console.log(1+2+"2");//output is 32
+
+//Increment Operator
+let a=15;
+++a    //prefix 1+15
+console.log(a);
+let b=15;
+b++    //postfix 15+1
+console.log(b);
+
+
+
+
+
+
+
